@@ -1,6 +1,4 @@
 # Welcome to the GIMP ML wiki!
-
-# OS Support
 The plugins have been tested with GIMP 2.10 on the following machines: <br>
 [1] macOS Catalina 10.15.4 <br>
 [2] ubuntu 18.04 LTS <br>
