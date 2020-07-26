@@ -1,4 +1,4 @@
-# Welcome to the GIMP-ML wiki!
+# OS Support
 The plugins have been tested with GIMP 2.10 on the following machines: <br>
 [1] macOS Catalina 10.15.4 <br>
 [2] ubuntu 18.04 LTS <br>
@@ -6,6 +6,8 @@ The plugins have been tested with GIMP 2.10 on the following machines: <br>
 [4] Debian GNU/Linux 10 (buster)
 
 # Demo videos on YouTube
+[<img src="http://img.youtube.com/vi/eMEd6vs47c4/0.jpg" width="400" height="300">](http://www.youtube.com/watch?v=eMEd6vs47c4)
+
 [<img src="http://img.youtube.com/vi/q9Ny5XqIUKk/0.jpg" width="400" height="300">](http://www.youtube.com/watch?v=q9Ny5XqIUKk)
 [<img src="http://img.youtube.com/vi/4YpTa-gqEIw/0.jpg" width="400" height="300">](http://www.youtube.com/watch?v=4YpTa-gqEIw)
 
