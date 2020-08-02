@@ -1,4 +1,3 @@
-# Demo videos on YouTube
 [<img src="http://img.youtube.com/vi/squyQYrllBg/0.jpg" width="400" height="300">](http://www.youtube.com/watch?v=squyQYrllBg)
 [<img src="http://img.youtube.com/vi/eMEd6vs47c4/0.jpg" width="400" height="300">](http://www.youtube.com/watch?v=eMEd6vs47c4)
 
