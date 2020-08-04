@@ -25,9 +25,11 @@ Example: <br>
 ![image1](https://github.com/kritiksoman/tmp/blob/master/trimap.png)<br>
 
 ## Deep Image Coloring
+The image should be greyscale but the image mode should be RGB. This can be done from Image->Mode->RGB... <br>
 Requires 2 layers as input:
 ![image1](https://github.com/kritiksoman/tmp/blob/master/deepcolor.png)<br>
 [1] Image Layer <br>
 [2] Color Mask Layer: A transparent RGB layer (with alpha channel) that contains (local points) dots of size 6 pixels specifying which color should be present at which location.<br>
 Example: <br>
 ![image1](https://github.com/kritiksoman/tmp/blob/master/colormask.png)<br>
+If the image and color mask layers are set to the same layer containing the image, the local points network will still give prediction. So the color mask layer is optional.
