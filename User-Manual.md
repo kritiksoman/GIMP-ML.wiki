@@ -24,3 +24,10 @@ Requires 2 layers as input:
 Example: <br>
 ![image1](https://github.com/kritiksoman/tmp/blob/master/trimap.png)<br>
 
+## Deep Image Coloring
+Requires 2 layers as input:
+![image1](https://github.com/kritiksoman/tmp/blob/master/deepcolor.png)<br>
+[1] Image Layer <br>
+[2] Color Mask Layer: A transparent RGB layer (with alpha channel) that contains (local points) dots of size 6 pixels specifying which color should be present at which location.<br>
+Example: <br>
+![image1](https://github.com/kritiksoman/tmp/blob/master/colormask.png)<br>
