@@ -9,6 +9,7 @@
 [8] [Deep Image Matting](https://openaccess.thecvf.com/content_cvpr_2017/papers/Xu_Deep_Image_Matting_CVPR_2017_paper.pdf) <br>
 [9] [AOD-Net: All-In-One Dehazing Network](https://openaccess.thecvf.com/content_ICCV_2017/papers/Li_AOD-Net_All-In-One_Dehazing_ICCV_2017_paper.pdf) <br>
 [10] [When AWGN-based Denoiser Meets Real Noises](https://arxiv.org/pdf/1904.03485.pdf)<br>
+[11] [EnlightenGAN: Deep Light Enhancement without Paired Supervision](https://arxiv.org/pdf/1906.06972.pdf)<br>
 
 # Code References
 The following have been ported : <br>
@@ -20,4 +21,5 @@ The following have been ported : <br>
 [6] https://github.com/twtygqyy/pytorch-SRResNet <br>
 [7] https://github.com/huochaitiantang/pytorch-deep-image-matting <br>
 [8] https://github.com/MayankSingal/PyTorch-Image-Dehazing <br>
-[9] https://github.com/yzhouas/PD-Denoising-pytorch
+[9] https://github.com/yzhouas/PD-Denoising-pytorch <br>
+[10] https://github.com/VITA-Group/EnlightenGAN <br>
