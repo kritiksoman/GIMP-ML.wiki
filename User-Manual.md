@@ -1,3 +1,31 @@
+## De-blur
+Works on currently selected layer as input.
+![image1](https://github.com/kritiksoman/tmp/blob/master/deblur.png)<br>
+
+## De-haze
+Works on currently selected layer as input.
+![image1](https://github.com/kritiksoman/tmp/blob/master/dehaze.png)<br>
+
+## De-noise
+Works on currently selected layer as input.
+![image1](https://github.com/kritiksoman/tmp/blob/master/denoise.png)<br>
+
+## Enlightening
+Works on currently selected layer as input.
+![image1](https://github.com/kritiksoman/tmp/blob/master/enlighten.png)<br>
+
+## MonoDepth
+Works on currently selected layer as input.
+![image1](https://github.com/kritiksoman/tmp/blob/master/monodepth.png)<br>
+
+## Semantic Segmentation
+Works on currently selected layer as input containing any of the following: person, bird, cat, cow, dog, horse, sheep,  aeroplane, bicycle, boat, bus, car, motorbike, train, bottle, chair, dining table, potted plant, sofa, and tv/monitor. <br> 
+![image1](https://github.com/kritiksoman/tmp/blob/master/semseg.png)<br>
+
+## Face Parsing
+Works on currently selected layer as input containing only portrait image of a person.<br>
+![image1](https://github.com/kritiksoman/tmp/blob/master/faceparse.png)<br>
+
 ## Face Portrait Generation
 Requires 3 layers as input: 
 ![image1](https://github.com/kritiksoman/tmp/blob/master/facegen.png)<br>
