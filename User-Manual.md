@@ -36,7 +36,7 @@ Requires 3 layers as input:
 ## Image Super-resolution
 Requires the factor by which the image is to be enlarged as input.<br>
 ![image1](https://github.com/kritiksoman/tmp/blob/master/super-resolution.png)<br>
-Set "Use as filter" to True if image size is medium/large in size (i.e., >~ 400pixels in height or width).<br>
+Set "Use as filter" to True if image size is medium/large in size (i.e., >~ 400pixels in height or width), otherwise you might run out of memory.<br>
 
 ## K-means Clustering
 Requires 3 inputs:<br>
