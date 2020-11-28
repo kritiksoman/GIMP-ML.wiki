@@ -1,3 +1,10 @@
+## Interpolate-frames
+Requires 3 inputs:<br>
+![image1](https://github.com/kritiksoman/tmp/blob/master/interpolate-frames.png)<br>
+[1] Image Layer which will be the starting frame. <br>
+[2] Image Layer which will be the ending frame. <br>
+[3] Output Location: Folder where interpolated frames should be saved. <br>
+
 ## De-blur
 Works on currently selected layer as input.
 ![image1](https://github.com/kritiksoman/tmp/blob/master/deblur.png)<br>
