@@ -2,7 +2,7 @@
 Requires 2 inputs:<br>
 ![image1](https://github.com/kritiksoman/tmp/blob/master/inpainting.png)<br>
 [1] Image Layer. <br>
-[2] Mask Layer containing mask of object to be removed. Background should be black (255,255,255) and object should be (0,0,0). <br>
+[2] Mask Layer containing mask of object to be removed. Background should be black (255,255,255) and object should be white (0,0,0). <br>
 
 ## Interpolate-frames
 Requires 3 inputs:<br>
