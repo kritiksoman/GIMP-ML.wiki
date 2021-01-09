@@ -10,8 +10,8 @@
 [9] [AOD-Net: All-In-One Dehazing Network](https://openaccess.thecvf.com/content_ICCV_2017/papers/Li_AOD-Net_All-In-One_Dehazing_ICCV_2017_paper.pdf) <br>
 [10] [When AWGN-based Denoiser Meets Real Noises](https://arxiv.org/pdf/1904.03485.pdf)<br>
 [11] [EnlightenGAN: Deep Light Enhancement without Paired Supervision](https://arxiv.org/pdf/1906.06972.pdf)<br>
-[12] [RIFE: Real-Time Intermediate Flow Estimation for Video Frame Interpolation](https://arxiv.org/pdf/2011.06294.pdf)
-[13] [Deep Two-Stage High-Resolution Image Inpainting](http://ceur-ws.org/Vol-2744/short18.pdf)
+[12] [RIFE: Real-Time Intermediate Flow Estimation for Video Frame Interpolation](https://arxiv.org/pdf/2011.06294.pdf)<br>
+[13] [Deep Two-Stage High-Resolution Image Inpainting](http://ceur-ws.org/Vol-2744/short18.pdf)<br>
 
 # Code References
 The following have been ported : <br>
