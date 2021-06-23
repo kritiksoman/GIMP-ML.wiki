@@ -7,3 +7,6 @@ The plugins have been tested with GIMP 2.10 on the following machines: <br>
 [3] ubuntu 20.04 LTS <br>
 [4] Debian GNU/Linux 10 (buster)
 
+The plugins (GIMP3-ML branch) have been tested with GIMP 2.99 on the following machines: <br>
+[1] ubuntu 20.04 LTS <br>
+[2] Windows 10 <br>
